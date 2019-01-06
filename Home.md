@@ -1,1 +1,1 @@
-Welcome to the rhinopython_furniture wiki! No Wiki
+There is no need for a wiki.
